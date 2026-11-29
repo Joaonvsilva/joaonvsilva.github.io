@@ -150,8 +150,8 @@
         {
           "id": "d4a2",
           "time": "10:30",
-          "text": "Comboio / Flixbus  direto Antuérpia → Brugges (~1h25)",
-          "booking": "todo"
+          "text": "Flixbus  direto Antuérpia → Brugges (~1h25)",
+          "booking": "booked"
         },
         {
           "id": "d4a3",
@@ -339,5 +339,5 @@
       ]
     }
   ],
-  "updated": "2026-11-29T12:45:03.384Z"
+  "updated": "2026-11-29T14:46:13.253Z"
 }
