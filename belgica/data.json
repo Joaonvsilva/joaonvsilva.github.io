@@ -258,7 +258,7 @@
         {
           "id": "d6a2",
           "time": "10:00",
-          "text": "Comboio / FlixbusBrugges → Gent-Sint-Pieters (~25-30 min) · passe SNCB",
+          "text": "Comboio Brugges → Gent-Sint-Pieters (~25-30 min) · passe SNCB",
           "booking": "booked"
         },
         {
@@ -339,5 +339,5 @@
       ]
     }
   ],
-  "updated": "2026-11-29T12:44:43.360Z"
+  "updated": "2026-11-29T12:45:03.384Z"
 }
