@@ -93,8 +93,8 @@
         {
           "id": "d3a2",
           "time": "11:30",
-          "text": "Comboio Flixbus Bruxelas → Antwerpen-Centraal  ",
-          "booking": "todo"
+          "text": "Comboio Bruxelas → Antwerpen-Centraal  ",
+          "booking": "booked"
         },
         {
           "id": "d3a3",
@@ -339,5 +339,5 @@
       ]
     }
   ],
-  "updated": "2026-11-29T12:08:52.199Z"
+  "updated": "2026-11-29T12:44:43.360Z"
 }
