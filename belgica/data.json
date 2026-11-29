@@ -16,7 +16,7 @@
           "id": "d1a2",
           "time": "21:30",
           "text": "Shuttle Flibco CRL → Bruxelas-Midi (~55 min) - (60e 2pax ida/volta)",
-          "booking": "todo"
+          "booking": "booked"
         },
         {
           "id": "d1a3",
@@ -339,5 +339,5 @@
       ]
     }
   ],
-  "updated": "2026-11-29T14:46:13.253Z"
+  "updated": "2026-11-29T15:27:00.877Z"
 }
